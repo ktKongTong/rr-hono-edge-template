@@ -1,0 +1,63 @@
+packages:
+  - apps/*
+  - packages/*
+  - tools/*
+  - website
+  - utils
+
+catalogMode: prefer
+
+overrides:
+  vite: "catalog:"
+  vitest: "catalog:"
+
+catalog:
+  react-router-hono-server: "npm:@ktfun/react-router-hono-server@2.26.1"
+  better-result: "^2.8.2"
+  zod: "^4.3.6"
+  typescript: npm:@typescript/native-preview@latest
+  vite: npm:@voidzero-dev/vite-plus-core@latest
+  vitest: npm:@voidzero-dev/vite-plus-test@latest
+  vite-plus: latest
+  "@types/deno": 2.5.0
+  "@types/node": ^24
+  "@types/bun": 1.3.13
+  "@rolldown/plugin-babel": "0.2.3"
+  "@vitejs/plugin-react": "6.0.1"
+catalogs:
+  better-auth:
+    better-auth: 1.6.8
+  hono:
+    hono: "^4.12.15"
+    hono-openapi: 1.3.0
+    "@hono/standard-validator": 0.2.2
+    "@hono/node-server": "2.0.0"
+    "@hono/vite-dev-server": "0.25.3"
+  tailwindcss:
+    "@tailwindcss/vite": "4.2.4"
+    "tailwindcss": "4.2.4"
+  worker:
+    "@cloudflare/workers-types": "^4.20260425.1"
+    "@cloudflare/vite-plugin": "^1.33.2"
+    "wrangler": "4.85.0"
+  react:
+    "react": "^19.2.5"
+    "react-dom": "^19.2.5"
+    "@types/react": "^19.2.14"
+    "@types/react-dom": "^19.2.3"
+  react-router:
+    "@react-router/node": "7.14.2"
+    "@react-router/serve": "7.14.2"
+    "react-router": "7.14.2"
+    "@react-router/dev": "7.14.2"
+  drizzle:
+    drizzle-kit: 1.0.0-beta.23
+    drizzle-orm: 1.0.0-beta.23
+
+peerDependencyRules:
+  allowAny:
+    - vite
+    - vitest
+  allowedVersions:
+    vite: "*"
+    vitest: "*"
